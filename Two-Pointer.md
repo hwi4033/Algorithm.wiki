@@ -69,13 +69,13 @@ Console.WriteLine(count);
 ![투 포인터 04](https://github.com/user-attachments/assets/d2a7963c-7558-4882-a1f0-1ca7e1f9251b)
 
 
-부분합이 M이랑 같으므로 count를 1 증가  
+부분합이 M보다 크므로 start를 1 증가  
 
 
 ![투 포인터 05](https://github.com/user-attachments/assets/9bb13e7d-bdcd-43c7-8e76-02308ea42ea3)
 
 
-부분합이 M보다 크거나 같으므로 start를 1 증가  
+부분합이 M이랑 같으므로 count를 1 증가한 후 start를 1 증가 
 
 
 ![투 포인터 06](https://github.com/user-attachments/assets/f53c55fa-4ae2-4158-9bd3-8fc5f4c40ffb)
